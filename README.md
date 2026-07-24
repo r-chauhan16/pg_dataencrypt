@@ -175,7 +175,7 @@ SET client_min_messages = log;      -- decisions only
 - No per-row SPI caching — one SPI call per (row × masked column); add a hash-table cache for production load
 - Superusers are subject to masking rules (by design — `is_member_of_role` is used, not `has_privs_of_role`)
 - `SELECT FOR UPDATE` on a masked column raises an error (intentional security safeguard)
-- Physical backups (`pg_basebackup`) contain plaintext — combine with `pg_tde` for at-rest encryption
+- Physical backups (`pg_basebackup`) contain plaintext — coming soon
 
 ---
 
