@@ -1,0 +1,5 @@
+# pg_dataencrypt extension
+comment = 'Dynamic Data Masking via Executor Hook'
+default_version = '1.0'
+module_pathname = '$libdir/pg_dataencrypt'
+relocatable = true

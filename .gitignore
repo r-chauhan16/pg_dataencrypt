@@ -1,0 +1,9 @@
+# Compiled output — never commit these
+*.o
+*.dylib
+*.so
+*.bc
+
+# PGXS build artifacts
+*.bki
+*.description
